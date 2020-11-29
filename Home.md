@@ -1,1 +1,2 @@
 High Level Design:
+https://viewer.diagrams.net/?highlight=0000ff&edit=_blank&layers=1&nav=1&title=HighLevelDesign.drawio#Uhttps%3A%2F%2Fraw.githubusercontent.com%2Fmountaineerman%2FKerbalKontrollerInterfaceModule%2Fmaster%2FDiagrams%2FHighLevelDesign.drawio
