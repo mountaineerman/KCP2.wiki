@@ -13,6 +13,7 @@ JRE: Java Runtime Environment (a.k.a. JVM, the Java Virtual Machine). **Are we u
 1. Install JDK 11.0.9. [Guide](https://www3.ntu.edu.sg/home/ehchua/programming/howto/JDK_Howto.html). [Download page](https://www.oracle.com/java/technologies/javase-downloads.html). Add JDK bin folder to Path (Edit user environment variables). Verify Java installation (see guide).
 1. **TBD: JRE. Included w/ JDK?**
 1. **TBD: Install Gradle?**
+1. **Attach kRPC Client Source Code?**
 1. Install Eclipse 2020-09. Install package "Eclipse IDE for Java Developers". In Eclipse Marketplace, ensure the following are installed: EGit, Gradle.
 1. [Configure EGit?](https://wiki.eclipse.org/EGit/User_Guide#Configuration)
 1. **TBD: JDK:** [Set default JDK for Eclipse. Link installed JDK to Project](https://stackoverflow.com/questions/13635563/setting-jdk-in-eclipse).
