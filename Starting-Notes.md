@@ -21,3 +21,7 @@ JRE: Java Runtime Environment (a.k.a. JVM, the Java Virtual Machine). **Are we u
 1. **TBD: JRE**
 1. Add "C/C++ Development Tools SDK" and "C/C++ Unit Testing Support" to Eclipse ([reference link](https://stackoverflow.com/questions/39283629/eclipse-ide-for-c-c-and-java)).
 1. **TBD:** [Arduino for Eclipse](https://www.eclipse.org/community/eclipse_newsletter/2017/april/article4.php)
+
+
+2. Install JDK
+https://www.azul.com/downloads/zulu-community/?version=java-11-lts&package=jdk
